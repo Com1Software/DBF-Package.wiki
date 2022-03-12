@@ -1,5 +1,7 @@
 # Package functions:
 
+[DBF Links and Information](https://github.com/Com1Software/Test-DBF-Package/wiki/Test-DBF-Package)
+
 ### CheckForFile
 
 Checks for full file name. Returns true if the file
