@@ -1,5 +1,3 @@
-# Welcome to the DBF-Package wiki!
-
 # Package functions:
 
 ### CheckForFile
@@ -11,34 +9,34 @@ is present and false if it is not.
 
 Loads a dbf file and returns a byte array.
 
-GetRecordCount
+### GetRecordCount
 
 Returns the record count of the loaded dbf file.
 
-GetRecordLength
+### GetRecordLength
 
 Returns the length of the records in the loaded dbf file.
 
-GetFirstRecordPosition
+### GetFirstRecordPosition
 
 Returns the first records position in the loaded dbf file.
 
-GetRecord
+### GetRecord
 
 Returns a specific record from the loaded dbf file.
 
-GetFieldCount
+### GetFieldCount
 
 Returns the field count of the loaded dbf file.
 
-GetFieldName
+### GetFieldName
 
 Returns a specified fields name.
 
-GetFieldLength
+### GetFieldLength
 
 Returns a specied fields lenghth.
 
-GetRecordField
+### GetRecordField
 
 Returns the Data in the specified Field and Record.
